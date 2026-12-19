@@ -1,0 +1,27 @@
+	@Test
+	public void testHealthNeverGoesBelowZero() {
+		Player p = new Player("Tester", new Weapon("Katana", 15));
+		p.takeDamage(500);
+		assertTrue(0, p.getHealth());
+		assertTrue(p.isAlive());
+	}
+
+	@Test
+	public void testSetHealthCappedAtMaxHealth() {
+		Player p = new Player("Tester", new Weapon("Katana", 15));
+		p.setHealth(999);
+		assertTrue(120, p.getHealth());
+	}
+
+	@Test
+	public void testSetHealthNegativeBecomesZero() {
+		Player p = new Player("Tester", new Weapon("Katana", 15));
+		p.setHealth(-5);
+		assertTrue(0, p.getHealth());
+	}
+	@Test
+	public void testEnemyDiesWhenDamageEqualsHealth() {
+		Enemy e = new Enemy("Scorpion", 30, 5, "A scorpion.", false);
+		e.takeDamage(30);
+		assertFalse(e.isAlive());
+	}

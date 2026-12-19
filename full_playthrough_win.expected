@@ -1,0 +1,206 @@
+=== QUEST FOR EARTH ===
+Ancient magic has reshaped the world. Defeat the Ice Dragon to restore it.
+
+Enter your name, adventurer: 
+Commands:
+  look               describe the room
+  go <direction>     move (or just type north/south/east/west)
+  status             show your health and weapon
+  fight              battle an enemy in the room
+  rest               heal fully (only at the campfire)
+  scout              count enemies in all connected areas
+  save / load        save or load your game
+  quit               exit the game
+
+== Amazon Rainforest ==
+Towering trees and glowing vines surround you. Strange birds sing in the canopy.
+A campfire burns here. Type 'rest' to heal fully.
+Exits:
+  north -> Chilling Peak
+  south -> Atlantis Ruins [locked]
+  east -> Savana
+
+> == Savana ==
+Endless sandy prisms shimmer under a golden sun.
+Enemies here: Sand Scorpion  (type 'fight' to battle)
+Exits:
+  east -> Great Pyramid
+  west -> Amazon Rainforest
+
+> 
+*** Sand Scorpion ***
+A scorpion the size of a horse bursts from the sand!
+
+Tester (HP 120/120) wielding Katana   vs   Sand Scorpion (HP 30/30)
+Combat (attack / flee) > You hit the Sand Scorpion for 15 damage.
+The Sand Scorpion hits you for 5 damage.
+
+Tester (HP 115/120) wielding Katana   vs   Sand Scorpion (HP 15/30)
+Combat (attack / flee) > You hit the Sand Scorpion for 15 damage.
+
+You defeated the Sand Scorpion!
+
+> == Great Pyramid ==
+Torches flicker along walls covered in hieroglyphs. The air smells of dust and debris.
+Enemies here: Mummy  (type 'fight' to battle)
+Exits:
+  west -> Savana
+
+> 
+*** Mummy ***
+A bandaged guardian lurches toward you, guarding the way to Atlantis.
+
+Tester (HP 115/120) wielding Katana   vs   Mummy (HP 45/45)
+Combat (attack / flee) > You hit the Mummy for 15 damage.
+The Mummy hits you for 7 damage.
+
+Tester (HP 108/120) wielding Katana   vs   Mummy (HP 30/45)
+Combat (attack / flee) > You hit the Mummy for 15 damage.
+The Mummy hits you for 7 damage.
+
+Tester (HP 101/120) wielding Katana   vs   Mummy (HP 15/45)
+Combat (attack / flee) > You hit the Mummy for 15 damage.
+
+You defeated the Mummy!
+Something shifts somewhere nearby... Atlantis Ruins is now open!
+
+> == Savana ==
+Endless sandy prisms shimmer under a golden sun.
+Exits:
+  east -> Great Pyramid
+  west -> Amazon Rainforest
+
+> == Amazon Rainforest ==
+Towering trees and glowing vines surround you. Strange birds sing in the canopy.
+A campfire burns here. Type 'rest' to heal fully.
+Exits:
+  north -> Chilling Peak
+  south -> Atlantis Ruins
+  east -> Savana
+
+> == Atlantis Ruins ==
+Deep depths and columns left inside a bubble on the ocean floor.
+Enemies here: Sea Serpent  (type 'fight' to battle)
+Exits:
+  north -> Amazon Rainforest
+
+> 
+*** Sea Serpent ***
+A Sea Serpent coils around the columns and hisses.
+
+Tester (HP 101/120) wielding Katana   vs   Sea Serpent (HP 60/60)
+Combat (attack / flee) > You hit the Sea Serpent for 15 damage.
+The Sea Serpent hits you for 10 damage.
+
+Tester (HP 91/120) wielding Katana   vs   Sea Serpent (HP 45/60)
+Combat (attack / flee) > You hit the Sea Serpent for 15 damage.
+The Sea Serpent hits you for 10 damage.
+
+Tester (HP 81/120) wielding Katana   vs   Sea Serpent (HP 30/60)
+Combat (attack / flee) > You hit the Sea Serpent for 15 damage.
+The Sea Serpent hits you for 10 damage.
+
+Tester (HP 71/120) wielding Katana   vs   Sea Serpent (HP 15/60)
+Combat (attack / flee) > You hit the Sea Serpent for 15 damage.
+
+You defeated the Sea Serpent!
+
+> == Amazon Rainforest ==
+Towering trees and glowing vines surround you. Strange birds sing in the canopy.
+A campfire burns here. Type 'rest' to heal fully.
+Exits:
+  north -> Chilling Peak
+  south -> Atlantis Ruins
+  east -> Savana
+
+> == Chilling Peak ==
+A freezing wind whistles across the peak, high above the clouds.
+Enemies here: Yeti  (type 'fight' to battle)
+Exits:
+  north -> Fortress [locked]
+  south -> Amazon Rainforest
+
+> 
+*** Yeti ***
+A huge white Yeti roars and pounds its chest.
+
+Tester (HP 71/120) wielding Katana   vs   Yeti (HP 55/55)
+Combat (attack / flee) > You hit the Yeti for 15 damage.
+The Yeti hits you for 9 damage.
+
+Tester (HP 62/120) wielding Katana   vs   Yeti (HP 40/55)
+Combat (attack / flee) > You hit the Yeti for 15 damage.
+The Yeti hits you for 9 damage.
+
+Tester (HP 53/120) wielding Katana   vs   Yeti (HP 25/55)
+Combat (attack / flee) > You hit the Yeti for 15 damage.
+The Yeti hits you for 9 damage.
+
+Tester (HP 44/120) wielding Katana   vs   Yeti (HP 10/55)
+Combat (attack / flee) > You hit the Yeti for 15 damage.
+
+You defeated the Yeti!
+Something shifts somewhere nearby... Fortress is now open!
+
+> == Amazon Rainforest ==
+Towering trees and glowing vines surround you. Strange birds sing in the canopy.
+A campfire burns here. Type 'rest' to heal fully.
+Exits:
+  north -> Chilling Peak
+  south -> Atlantis Ruins
+  east -> Savana
+
+> You rest by the fire. HP restored to 120.
+
+> == Chilling Peak ==
+A freezing wind whistles across the peak, high above the clouds.
+Exits:
+  north -> Fortress
+  south -> Amazon Rainforest
+
+> == Fortress ==
+A fortress of black stone's towers over you. The air is chilling and smokey.
+Enemies here: Frost Dragon  (type 'fight' to battle)
+Exits:
+  south -> Chilling Peak
+
+> 
+*** Frost Dragon ***
+The Frost Dragon unfurls its icy wings and breathes a cloud of frost!
+
+Tester (HP 120/120) wielding Katana   vs   Frost Dragon (HP 110/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 106/120) wielding Katana   vs   Frost Dragon (HP 95/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 92/120) wielding Katana   vs   Frost Dragon (HP 80/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 78/120) wielding Katana   vs   Frost Dragon (HP 65/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 64/120) wielding Katana   vs   Frost Dragon (HP 50/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 50/120) wielding Katana   vs   Frost Dragon (HP 35/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 36/120) wielding Katana   vs   Frost Dragon (HP 20/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+The Frost Dragon hits you for 14 damage.
+
+Tester (HP 22/120) wielding Katana   vs   Frost Dragon (HP 5/110)
+Combat (attack / flee) > You hit the Frost Dragon for 15 damage.
+
+You defeated the Frost Dragon!
+
+*** The Frost Dragon is defeated and the ice melts away. ***
+~~ You restored the world. YOU WIN! ~~
+Thanks for playing!
