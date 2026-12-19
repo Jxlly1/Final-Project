@@ -2,7 +2,7 @@
 Project OverView: This project was a very rich and enlightening experience for me being I always wanted to create my own game, however, little did I know the complexities behind every action inside of a simple game. Quest for Earth is a text-based adventure game written in Java. The player explores a fantasy version of Earth made up of linked areas where they are able to fights enemies in each area, finaly, attempting to defeat the Frost Dragon, restoring the world.
 
 # How To Run
-
+Import Project into an existing workspace, open the file and run Game.Java
 
 # Classes & Roles
 ### Attackable (interface)	
